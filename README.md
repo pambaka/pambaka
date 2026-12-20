@@ -11,8 +11,9 @@ Under construction:
 ✅ Find a player's games  
 ✅ Copy PGNs  
 ✅ Download as a single PGN file  
-⬜ ZIP download  
-⬜ Clock time after each move  
+⬜ Download as ZIP  
+⬜ See clock times after each move  
+✅ See illegal moves highlighted, PGNs stay valid 🆕  
 <!--
 **pambaka/pambaka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
